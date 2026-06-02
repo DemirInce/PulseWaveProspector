@@ -1,0 +1,53 @@
+MISSION Default
+
+# intro
+We've [X] you into a [Y] area.
+
+X: dropped / deployed / sent
+Y: quiet / safe / calm / secure
+
+# objective
+Follow your heatmap and locate the [Z].
+
+Z: target / objective / goods
+
+# warning
+[H] [G] [F] in the sector, so be [D].
+
+H: We've detected / Scanners show / Scouts report
+G: hostile / unfriendly / competing
+F: activity / players / agents / ships / signatures
+D: on your guard / vigilant / alert / ready
+
+# target_ocated
+The [R] should be [V] now. 
+
+R: target / objective / goods
+V: near / in range / nearby
+
+# collect 
+Collect it all, and [K].
+
+K: come home / return to base / get out of there
+
+# exit
+[P]. We've [U] the exit gate. It's marked on your map.
+
+P: That's job done / That's the last of 'em / We have them all / You got them all
+U: activated / deployed / launched
+
+# Remark_1
+[A].
+
+A: Management thanks you for your service / Remember, the mothership will leave with, or without you / The mothership will leave with, or without you / Well done prospector
+
+# finish
+The exit gate is [B]. It needs your ship [Q] to activate.
+
+B: nearby / in range / around here somewhere
+Q: in it's radius / near by / close by
+
+# Remark_2
+[W].
+
+W: You're almost home / You're almost there / Please don't die now 
